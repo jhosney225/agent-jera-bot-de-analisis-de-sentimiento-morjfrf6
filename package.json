@@ -1,0 +1,6 @@
+{
+  "name": "agent-jera-bot-de-analisis-de-sentimiento-morjfrf6",
+  "version": "1.0.0",
+  "description": "Proyecto de Jera [Gen5]: bot de analisis de sentimiento de noticias financieras",
+  "main": "index.js"
+}
